@@ -366,3 +366,17 @@ header nav a[aria-current="page"] { color: var(--text); }
 .press-icon img { width: 96px; height: 96px; }
 blockquote { margin: 16px 0; padding: 4px 0 4px 16px; border-left: 4px solid var(--accent); }
 blockquote p { margin: 0 0 4px; }
+
+/* Rollenkarten: Vorschau der Seiten und Download-Knöpfe. */
+.sheets { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+.sheets img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 8px; background: #fff; }
+.downloads { list-style: none; padding: 0; margin: 16px 0 8px; display: flex; flex-wrap: wrap; gap: 12px; }
+.downloads a { display: inline-block; padding: 10px 20px; border-radius: 999px; background: var(--accent); color: #FFFFFF; font-weight: 600; }
+.downloads a.secondary { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.downloads a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+  .downloads a { color: #0A2C22; }
+  .downloads a.secondary { color: var(--accent); }
+}
+.facts.roles { margin-bottom: 16px; }
+.facts.roles dt { color: var(--text); font-weight: 600; }
